@@ -10,11 +10,11 @@ Traductions non officielles de *Get started with MicroPython on Raspberry Pi Pic
 
 | Langue | HTML | PDF |
 |---|---|---|
-| Français | [Consulter](gsm-pico-2/get-started-micropython-pico-2-2w_fr.html) | [Télécharger](gsm-pico-2/get-started-micropython-pico-2-2w_fr.pdf) |
-| Español | [Consulter](gsm-pico-2/get-started-micropython-pico-2-2w_es.html) | [Télécharger](gsm-pico-2/get-started-micropython-pico-2-2w_es.pdf) |
-| Deutsch | [Consulter](gsm-pico-2/get-started-micropython-pico-2-2w_de.html) | [Télécharger](gsm-pico-2/get-started-micropython-pico-2-2w_de.pdf) |
-| Português | [Consulter](gsm-pico-2/get-started-micropython-pico-2-2w_pt.html) | [Télécharger](gsm-pico-2/get-started-micropython-pico-2-2w_pt.pdf) |
-| Italiano | [Consulter](gsm-pico-2/get-started-micropython-pico-2-2w_it.html) | [Télécharger](gsm-pico-2/get-started-micropython-pico-2-2w_it.pdf) |
+| Français | [Consulter](https://yupabaggins.github.io/pico/gsm-pico-2/get-started-micropython-pico-2-2w_fr.html) | [Télécharger](https://yupabaggins.github.io/pico/gsm-pico-2/get-started-micropython-pico-2-2w_fr.pdf) |
+| Español | [Consulter](https://yupabaggins.github.io/pico/gsm-pico-2/get-started-micropython-pico-2-2w_es.html) | [Télécharger](https://yupabaggins.github.io/pico/gsm-pico-2/get-started-micropython-pico-2-2w_es.pdf) |
+| Deutsch | [Consulter](https://yupabaggins.github.io/pico/gsm-pico-2/get-started-micropython-pico-2-2w_de.html) | [Télécharger](https://yupabaggins.github.io/pico/gsm-pico-2/get-started-micropython-pico-2-2w_de.pdf) |
+| Português | [Consulter](https://yupabaggins.github.io/pico/gsm-pico-2/get-started-micropython-pico-2-2w_pt.html) | [Télécharger](https://yupabaggins.github.io/pico/gsm-pico-2/get-started-micropython-pico-2-2w_pt.pdf) |
+| Italiano | [Consulter](https://yupabaggins.github.io/pico/gsm-pico-2/get-started-micropython-pico-2-2w_it.html) | [Télécharger](https://yupabaggins.github.io/pico/gsm-pico-2/get-started-micropython-pico-2-2w_it.pdf) |
 
 Ces traductions ont été produites avec **Mistral AI**, puis corrigées manuellement. Elles ne sont pas validées par Raspberry Pi Press et une relecture complète reste recommandée. La version anglaise originale n’est pas incluse dans ce dépôt.
 

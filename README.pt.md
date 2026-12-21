@@ -10,11 +10,11 @@ Traduções não oficiais de *Get started with MicroPython on Raspberry Pi Pico*
 
 | Idioma | HTML | PDF |
 |---|---|---|
-| Français | [Ler](gsm-pico-2/get-started-micropython-pico-2-2w_fr.html) | [Baixar](gsm-pico-2/get-started-micropython-pico-2-2w_fr.pdf) |
-| Español | [Ler](gsm-pico-2/get-started-micropython-pico-2-2w_es.html) | [Baixar](gsm-pico-2/get-started-micropython-pico-2-2w_es.pdf) |
-| Deutsch | [Ler](gsm-pico-2/get-started-micropython-pico-2-2w_de.html) | [Baixar](gsm-pico-2/get-started-micropython-pico-2-2w_de.pdf) |
-| Português | [Ler](gsm-pico-2/get-started-micropython-pico-2-2w_pt.html) | [Baixar](gsm-pico-2/get-started-micropython-pico-2-2w_pt.pdf) |
-| Italiano | [Ler](gsm-pico-2/get-started-micropython-pico-2-2w_it.html) | [Baixar](gsm-pico-2/get-started-micropython-pico-2-2w_it.pdf) |
+| Français | [Ler](https://yupabaggins.github.io/pico/gsm-pico-2/get-started-micropython-pico-2-2w_fr.html) | [Baixar](https://yupabaggins.github.io/pico/gsm-pico-2/get-started-micropython-pico-2-2w_fr.pdf) |
+| Español | [Ler](https://yupabaggins.github.io/pico/gsm-pico-2/get-started-micropython-pico-2-2w_es.html) | [Baixar](https://yupabaggins.github.io/pico/gsm-pico-2/get-started-micropython-pico-2-2w_es.pdf) |
+| Deutsch | [Ler](https://yupabaggins.github.io/pico/gsm-pico-2/get-started-micropython-pico-2-2w_de.html) | [Baixar](https://yupabaggins.github.io/pico/gsm-pico-2/get-started-micropython-pico-2-2w_de.pdf) |
+| Português | [Ler](https://yupabaggins.github.io/pico/gsm-pico-2/get-started-micropython-pico-2-2w_pt.html) | [Baixar](https://yupabaggins.github.io/pico/gsm-pico-2/get-started-micropython-pico-2-2w_pt.pdf) |
+| Italiano | [Ler](https://yupabaggins.github.io/pico/gsm-pico-2/get-started-micropython-pico-2-2w_it.html) | [Baixar](https://yupabaggins.github.io/pico/gsm-pico-2/get-started-micropython-pico-2-2w_it.pdf) |
 
 Estas traduções foram produzidas com **Mistral AI** e depois corrigidas manualmente. Não são validadas pela Raspberry Pi Press e recomenda-se uma revisão completa. A versão original em inglês não está incluída neste repositório.
 

@@ -10,11 +10,11 @@ Traducciones no oficiales de *Get started with MicroPython on Raspberry Pi Pico*
 
 | Idioma | HTML | PDF |
 |---|---|---|
-| Français | [Consultar](gsm-pico-2/get-started-micropython-pico-2-2w_fr.html) | [Descargar](gsm-pico-2/get-started-micropython-pico-2-2w_fr.pdf) |
-| Español | [Consultar](gsm-pico-2/get-started-micropython-pico-2-2w_es.html) | [Descargar](gsm-pico-2/get-started-micropython-pico-2-2w_es.pdf) |
-| Deutsch | [Consultar](gsm-pico-2/get-started-micropython-pico-2-2w_de.html) | [Descargar](gsm-pico-2/get-started-micropython-pico-2-2w_de.pdf) |
-| Português | [Consultar](gsm-pico-2/get-started-micropython-pico-2-2w_pt.html) | [Descargar](gsm-pico-2/get-started-micropython-pico-2-2w_pt.pdf) |
-| Italiano | [Consultar](gsm-pico-2/get-started-micropython-pico-2-2w_it.html) | [Descargar](gsm-pico-2/get-started-micropython-pico-2-2w_it.pdf) |
+| Français | [Consultar](https://yupabaggins.github.io/pico/gsm-pico-2/get-started-micropython-pico-2-2w_fr.html) | [Descargar](https://yupabaggins.github.io/pico/gsm-pico-2/get-started-micropython-pico-2-2w_fr.pdf) |
+| Español | [Consultar](https://yupabaggins.github.io/pico/gsm-pico-2/get-started-micropython-pico-2-2w_es.html) | [Descargar](https://yupabaggins.github.io/pico/gsm-pico-2/get-started-micropython-pico-2-2w_es.pdf) |
+| Deutsch | [Consultar](https://yupabaggins.github.io/pico/gsm-pico-2/get-started-micropython-pico-2-2w_de.html) | [Descargar](https://yupabaggins.github.io/pico/gsm-pico-2/get-started-micropython-pico-2-2w_de.pdf) |
+| Português | [Consultar](https://yupabaggins.github.io/pico/gsm-pico-2/get-started-micropython-pico-2-2w_pt.html) | [Descargar](https://yupabaggins.github.io/pico/gsm-pico-2/get-started-micropython-pico-2-2w_pt.pdf) |
+| Italiano | [Consultar](https://yupabaggins.github.io/pico/gsm-pico-2/get-started-micropython-pico-2-2w_it.html) | [Descargar](https://yupabaggins.github.io/pico/gsm-pico-2/get-started-micropython-pico-2-2w_it.pdf) |
 
 Estas traducciones se produjeron con **Mistral AI** y luego se corrigieron manualmente. No están validadas por Raspberry Pi Press y se recomienda una revisión completa. La versión inglesa original no está incluida en este repositorio.
 
