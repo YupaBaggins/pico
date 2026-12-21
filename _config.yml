@@ -1,0 +1,13 @@
+# Configuration Jekyll du site GitHub Pages (ajoutée lors de la session SEO
+# 2026-12-21). Le thème est celui utilisé par défaut jusqu'ici (primer) ;
+# jekyll-seo-tag était déjà actif et est déclaré explicitement ici.
+theme: jekyll-theme-primer
+title: Pico
+description: >-
+  Ressources et guides non officiels pour Raspberry Pi Pico : traductions en
+  5 langues (FR, ES, DE, PT, IT) de « Get started with MicroPython on
+  Raspberry Pi Pico » (2e édition, Raspberry Pi Press), en HTML hors-ligne
+  et PDF A4. Licence CC BY-NC-SA 3.0.
+lang: fr
+plugins:
+  - jekyll-seo-tag

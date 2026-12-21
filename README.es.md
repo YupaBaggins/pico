@@ -1,3 +1,9 @@
+---
+title: "MicroPython en Raspberry Pi Pico — guía en 5 idiomas"
+description: "Guía de MicroPython para Raspberry Pi Pico (2.ª ed.) en 5 idiomas: HTML offline y PDF A4. Traducciones no oficiales, licencia CC BY-NC-SA 3.0."
+lang: es
+---
+
 # Pico
 
 **Idiomas:** [Français](README.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Italiano](README.it.md)
